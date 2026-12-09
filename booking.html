@@ -1,0 +1,39 @@
+<DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронювання — кав&#39;ярня - книгарня &#39;&#39;ЧемоданЪ&#39;&#39;</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a href="index.html" class="brand-name" data-i18n="brand_name">кав'ярня - книгарня ''ЧемоданЪ''</a>
+      <nav class="site-nav">
+        <a href="index.html" class="active" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" data-i18n="nav_menu">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      <a class="reserve-nav" href="booking.html" data-booking-i18n="0">Бронювання</a></nav>
+      <div class="lang-switch">
+        <button data-lang="uk">UA</button>
+        <button data-lang="ru">RU</button>
+        <button data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="reserve-page"><section class="reserve-intro"><span class="reserve-kicker">кав&#39;ярня - книгарня &#39;&#39;ЧемоданЪ&#39;&#39;</span><h1 data-booking-i18n="1">Забронювати столик</h1><p data-booking-i18n="2">Оберіть дату, час і кількість гостей.</p><a href="contacts.html" data-booking-i18n="0">Бронювання</a></section><section class="reserve-panel"><form id="demo-reservation"><div class="reserve-grid"><label><span data-booking-i18n="3">Дата</span><input required type="date" name="date"></label><label><span data-booking-i18n="4">Час</span><input required type="time" name="time"></label><label><span data-booking-i18n="5">Кількість гостей</span><input required type="number" min="1" max="30" value="2" name="guests"></label><label><span data-booking-i18n="6">Ім’я</span><input required type="text" autocomplete="name" name="name"></label><label><span data-booking-i18n="7">Телефон</span><input required type="tel" autocomplete="tel" name="phone"></label><label class="reserve-wide"><span data-booking-i18n="8">Коментар (необов’язково)</span><textarea name="comment" rows="3"></textarea></label></div><button type="submit" class="reserve-submit"><span data-booking-i18n="9">Забронювати</span></button><p id="reserve-status" role="status" hidden></p></form></section></main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p data-i18n="brand_name">кав'ярня - книгарня ''ЧемоданЪ''</p>
+      <p data-i18n="footer_address">вулиця Бессарабська, Ізмаїл, Одеська область, Україна, 68601</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
